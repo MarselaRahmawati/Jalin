@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1024205441127",
+    "project_id": "jalin-ap",
+    "storage_bucket": "jalin-ap.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1024205441127:android:7c0edeba4e38f1dd39acc2",
+        "android_client_info": {
+          "package_name": "com.example.jalin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3ew1WlRkWfHGfqstyP2WGrJYi1TdNTsg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
