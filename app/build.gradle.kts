@@ -54,6 +54,11 @@ dependencies {
         "com.google.firebase:firebase-auth-ktx:23.0.0"
     )
 
+    // FIREBASE REALTIME DATABASE
+    implementation(
+        "com.google.firebase:firebase-database-ktx:21.0.0"
+    )
+
     testImplementation(libs.junit)
 
     androidTestImplementation(
