@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFF7FA">
+
+    <!-- SCROLL -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- HEADER -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="110dp"
+                android:background="#FCE4EC"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Vendor Jalin"
+                    android:textColor="#EC6C9E"
+                    android:textSize="28sp"
+                    android:textStyle="bold"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginTop="20dp"
+                    tools:ignore="TextContrastCheck" />
+
+            </LinearLayout>
+
+            <!-- BOX KATEGORI -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#EC6C9E"
+                android:layout_margin="20dp"
+                android:padding="15dp"
+                android:orientation="vertical">
+
+                <!-- BARIS 1 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <!-- BAGIAN INI YANG DITAMBAHKAN KODENYA -->
+                    <ImageView
+                        android:id="@+id/imgVendorMua"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:contentDescription="Pilih Vendor MUA" android:layout_width="0dp"
+                        android:layout_height="70dp"
+                        android:layout_weight="1"
+                        android:layout_margin="5dp"
+                        android:background="#FFFFFF"
+                        android:padding="5dp"
+                        android:src="@drawable/vendor_mua"/>
+
+                    <ImageView
+                        android:id="@+id/imgVendorFotografer"
+                        android:layout_width="0dp"
+                        android:layout_height="70dp"
+                        android:layout_weight="1"
+                        android:layout_margin="5dp"
+                        android:background="#FFFFFF"
+                        android:padding="5dp"
+                        android:src="@drawable/vendor_foto"/>
+
+                    <ImageView
+                        android:id="@+id/imgVendorDekorasi"
+                        android:layout_width="0dp"
+                        android:layout_height="70dp"
+                        android:layout_weight="1"
+                        android:layout_margin="5dp"
+                        android:background="#FFFFFF"
+                        android:padding="5dp"
+                        android:src="@drawable/vendor_dekorasi"/>
+
+                </LinearLayout>
+
+                <!-- BARIS 2 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:id="@+id/imgVendorSouvenir"
+                        android:layout_width="0dp"
+                        android:layout_height="70dp"
+                        android:layout_weight="1"
+                        android:layout_margin="5dp"
+                        android:background="#FFFFFF"
+                        android:padding="5dp"
+                        android:src="@drawable/vendor_souvenir"/>
+
+                    <ImageView
+                        android:id="@+id/imgVendorVenue"
+                        android:layout_width="0dp"
+                        android:layout_height="70dp"
+                        android:layout_weight="1"
+                        android:layout_margin="5dp"
+                        android:background="#FFFFFF"
+                        android:padding="5dp"
+                        android:src="@drawable/vendor_gedung"/>
+
+                    <ImageView
+                        android:id="@+id/imgVendorCatering"
+                        android:layout_width="0dp"
+                        android:layout_height="70dp"
+                        android:layout_weight="1"
+                        android:layout_margin="5dp"
+                        android:background="#FFFFFF"
+                        android:padding="5dp"
+                        android:src="@drawable/vendor_catering"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- REKOMENDASI -->
+            <TextView
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:text="Rekomendasi Vendor"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:background="#EC6C9E"
+                android:padding="6dp"
+                android:layout_marginStart="20dp"
+                tools:ignore="TextContrastCheck" />
+
+            <!-- VENDOR 1 -->
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="140dp"
+                android:layout_margin="20dp"
+                android:scaleType="fitXY"
+                android:src="@drawable/rekomendasi1"/>
+
+            <!-- VENDOR 2 -->
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="140dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:layout_marginBottom="20dp"
+                android:scaleType="fitXY"
+                android:src="@drawable/rekomendasi2"/>
+
+            <!-- VENDOR 3 -->
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="140dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:layout_marginBottom="20dp"
+                android:scaleType="fitXY"
+                android:src="@drawable/rekomendasi3"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- NAVBAR -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:background="#EC6C9E"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/navSale"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_sale" />
+
+        <ImageView
+            android:id="@+id/navKerjasama"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_kerjasama" />
+
+        <ImageView
+            android:id="@+id/navHome"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_home" />
+
+        <ImageView
+            android:id="@+id/navWO"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_wo" />
+
+        <ImageView
+            android:id="@+id/navProfile"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_profile" />
+
+    </LinearLayout>
+
+</LinearLayout>

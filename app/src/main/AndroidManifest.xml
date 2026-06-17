@@ -13,6 +13,93 @@
         android:theme="@style/Theme.Jalin"
         tools:targetApi="31">
         <activity
+            android:name=".EditProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VendorDetailSouvenirActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SouvenirActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VendorDetailCateringActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CateringActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VendorDetailVenueActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VenueActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VendorDetailDekorasiActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DekorasiActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VendorDetailFotograferActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FotograferActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VendorDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DetailPaketActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PaketWeddingOrganizerActivity"
+            android:exported="false" />
+        <activity
+            android:name=".WeddingOrganizerListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".WeddingOrganizerActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HasilFilterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FilterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ChatVendorActivity"
+            android:exported="false" />
+        <activity
+            android:name=".BookingBerhasilActivity"
+            android:exported="false" />
+        <activity
+            android:name=".BookingTanggalActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PembayaranActivity"
+            android:exported="false" />
+        <activity
+            android:name=".KeranjangActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PortofolioActivity"
+            android:exported="false" />
+        <activity
+            android:name=".InformasiVendorActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DetailInformasiActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MuaActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VendorActivity"
+            android:exported="false" />
+        <activity
             android:name=".HomeActivity"
             android:exported="false" />
         <activity
@@ -23,10 +110,10 @@
             android:exported="false" />
         <activity
             android:name=".LoginActivity"
-            android:exported="false" /> <!-- WELCOME -->
+            android:exported="false" />
         <activity
             android:name=".WelcomeActivity"
-            android:exported="false" /> <!-- LANDING -->
+            android:exported="false" />
         <activity
             android:name=".LandingActivity"
             android:exported="true">

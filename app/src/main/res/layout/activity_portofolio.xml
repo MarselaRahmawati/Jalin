@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFC1CC"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="PORTOFOLIO"
+        android:textAlignment="center"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:layout_marginBottom="16dp"/>
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/azana_porto"
+        android:layout_marginBottom="16dp"/>
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:alignmentMode="alignMargins"
+        android:columnOrderPreserved="false">
+
+        <ImageView android:layout_width="0dp" android:layout_height="150dp" android:layout_columnWeight="1" android:layout_margin="8dp" android:scaleType="centerCrop" android:src="@drawable/porto1" />
+        <ImageView android:layout_width="0dp" android:layout_height="150dp" android:layout_columnWeight="1" android:layout_margin="8dp" android:scaleType="centerCrop" android:src="@drawable/porto2" />
+
+        <ImageView android:layout_width="0dp" android:layout_height="150dp" android:layout_columnWeight="1" android:layout_margin="8dp" android:scaleType="centerCrop" android:src="@drawable/porto3" />
+        <ImageView android:layout_width="0dp" android:layout_height="150dp" android:layout_columnWeight="1" android:layout_margin="8dp" android:scaleType="centerCrop" android:src="@drawable/porto4" />
+
+        <ImageView android:layout_width="0dp" android:layout_height="150dp" android:layout_columnWeight="1" android:layout_margin="8dp" android:scaleType="centerCrop" android:src="@drawable/porto5" />
+        <ImageView android:layout_width="0dp" android:layout_height="150dp" android:layout_columnWeight="1" android:layout_margin="8dp" android:scaleType="centerCrop" android:src="@drawable/porto6" />
+
+    </GridLayout>
+</LinearLayout>

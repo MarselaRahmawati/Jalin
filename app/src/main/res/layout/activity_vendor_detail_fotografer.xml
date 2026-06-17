@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFF7FA">
+
+    <ImageView
+        android:id="@+id/btnBack"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="12dp"
+        android:src="@android:drawable/ic_media_previous"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Vendor Fotografer"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#EC6C9E"
+        android:layout_marginStart="16dp"/>
+
+    <TextView
+        android:id="@+id/tvNamaVendor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Golden Moment"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#666666"
+        android:layout_marginStart="16dp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvPaket"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="12dp"/>
+
+</LinearLayout>

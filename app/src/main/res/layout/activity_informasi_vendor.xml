@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:fillViewport="true">
+
+    <!-- Sisa kode kamu tetap sama di bawah ini... -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Banner -->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/bg_azana" />
+
+        <!-- 1. Baris Lokasi -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_lokasi" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:background="@drawable/bg_pink" android:padding="10dp" android:text="Jl. Salemba Raya No. 4, Jakarta Pusat" android:textColor="#000000" />
+        </LinearLayout>
+
+        <!-- 2. Baris WhatsApp -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_whatsapp" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:background="@drawable/bg_pink" android:padding="10dp" android:text="+623379879980" android:textColor="#000000" />
+        </LinearLayout>
+
+        <!-- 3. Baris TikTok -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_tiktok" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:background="@drawable/bg_pink" android:padding="10dp" android:text="/@Azana_Make up" android:textColor="#000000" />
+        </LinearLayout>
+
+        <!-- 4. Baris Instagram -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_instragram" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:background="@drawable/bg_pink" android:padding="10dp" android:text="/@Azana_Make up" android:textColor="#000000" />
+        </LinearLayout>
+
+        <!-- 5. Baris Klien -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_people" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:background="@drawable/bg_pink" android:padding="10dp" android:text="250 Klien" android:textColor="#000000" />
+        </LinearLayout>
+
+        <!-- Rating dan Ulasan -->
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#FFC1CC"
+            android:text="Rating dan ulasan"
+            android:textColor="#000000" />
+
+        <!-- Bagian Rating & Ulasan -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Rating dan ulasan diverifikasi dan berasal dari orang yang menggunakan layanan ini"
+            android:textSize="12sp" />
+
+        <!-- Rating Angka & Bintang -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="5,0" android:textSize="24sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="⭐⭐⭐⭐⭐" />
+            </LinearLayout>
+
+            <!-- Diagram Batang Rating -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:orientation="vertical">
+                <!-- Contoh 1 baris rating (ulangi untuk 5 sampai 1) -->
+                <ProgressBar style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="8dp" android:progress="100" android:progressTint="#5C6BC0" />
+                <ProgressBar style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="8dp" android:layout_marginTop="4dp" android:progress="80" android:progressTint="#5C6BC0" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Contoh Satu Blok Ulasan dengan Profil -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:orientation="vertical">
+
+            <!-- Baris Profil: Foto + Nama -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <!-- Ganti @drawable/ic_profile dengan file foto profilmu -->
+                <ImageView
+                    android:layout_width="35dp"
+                    android:layout_height="35dp"
+                    android:src="@drawable/ft_profileulasan1" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:text="Calistya"
+                    android:textStyle="bold"
+                    android:textColor="#000000" />
+            </LinearLayout>
+
+            <!-- Rating & Tanggal -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="45dp"
+                android:text="⭐⭐⭐⭐⭐  08/05/2025"
+                android:textSize="10sp" />
+
+            <!-- Isi Ulasan -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="45dp"
+                android:layout_marginTop="4dp"
+                android:text="Bagus banget hasil make upnya, bisa tahan selama acara berlangsung dan tidak longsor" />
+
+        </LinearLayout>
+
+        <!-- ULASAN 2: Putri -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <ImageView android:layout_width="35dp" android:layout_height="35dp" android:src="@drawable/ft_profileulasan2" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:text="Putri" android:textStyle="bold" android:textColor="#000000" />
+            </LinearLayout>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="45dp" android:text="⭐⭐⭐⭐⭐  12/04/2026" android:textSize="10sp" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="45dp" android:layout_marginTop="4dp" android:text="Thanks you azana make up ga sia sia pakek azana di hari spesialku." />
+        </LinearLayout>
+
+        <!-- ULASAN 3: Rara -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <ImageView android:layout_width="35dp" android:layout_height="35dp" android:src="@drawable/ft_profileulasan3" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:text="Rara" android:textStyle="bold" android:textColor="#000000" />
+            </LinearLayout>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="45dp" android:text="⭐⭐⭐⭐⭐  01/06/2026" android:textSize="10sp" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="45dp" android:layout_marginTop="4dp" android:text="Sangat puas! Make upnya flawless dan tahan lama banget." />
+        </LinearLayout>
+
+        <!-- Tombol Bawah -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:orientation="horizontal">
+            <Button android:id="@+id/btnKembali" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Kembali" android:backgroundTint="#FF80AB" />
+            <Button android:id="@+id/btnPortofolio" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="10dp" android:text="Portofolio" android:backgroundTint="#FF80AB" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

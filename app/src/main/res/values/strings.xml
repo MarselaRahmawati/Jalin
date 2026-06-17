@@ -1,3 +1,12 @@
 <resources>
     <string name="app_name">Jalin</string>
+    <string name="selamat_datang">Selamat Datang</string>
+
+    <string name="wedding_organizer">Wedding Organizer</string>
+
+    <string name="deskripsi_wo">
+        Temukan Wedding Organizer terbaik sesuai gaya pernikahan impian Anda.
+    </string>
+
+    <string name="next">Next</string>
 </resources>

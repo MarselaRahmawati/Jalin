@@ -1,12 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:background="#FFF7FA">
 
-    <!-- SCROLL -->
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -18,7 +16,6 @@
             android:layout_height="wrap_content"
             android:orientation="vertical">
 
-            <!-- HEADER -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -28,7 +25,6 @@
                 android:paddingTop="18dp"
                 android:paddingBottom="12dp">
 
-                <!-- LOGO -->
                 <ImageView
                     android:layout_width="120dp"
                     android:layout_height="50dp"
@@ -36,7 +32,6 @@
                     android:scaleType="fitStart"
                     android:contentDescription="Logo"/>
 
-                <!-- SUBTITLE -->
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -47,7 +42,6 @@
 
             </LinearLayout>
 
-            <!-- BANNER -->
             <ImageView
                 android:layout_width="match_parent"
                 android:layout_height="170dp"
@@ -55,7 +49,6 @@
                 android:scaleType="centerCrop"
                 android:contentDescription="Banner"/>
 
-            <!-- MENU BUTTON -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -64,6 +57,7 @@
                 android:paddingTop="14dp">
 
                 <Button
+                    android:id="@+id/btnVendor"
                     android:layout_width="0dp"
                     android:layout_height="50dp"
                     android:layout_weight="1"
@@ -79,6 +73,7 @@
                     android:layout_height="wrap_content"/>
 
                 <Button
+                    android:id="@+id/btnWO"
                     android:layout_width="0dp"
                     android:layout_height="50dp"
                     android:layout_weight="1"
@@ -90,8 +85,8 @@
                     android:backgroundTint="#FFFFFF"/>
             </LinearLayout>
 
-            <!-- FILTER -->
             <Button
+                android:id="@+id/btnFilter"
                 android:layout_width="170dp"
                 android:layout_height="55dp"
                 android:text="Filter"
@@ -103,7 +98,6 @@
                 android:layout_gravity="center_horizontal"
                 android:layout_marginTop="20dp"/>
 
-            <!-- TEXT -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -116,7 +110,6 @@
                 android:textAlignment="center"
                 android:paddingHorizontal="20dp"/>
 
-            <!-- VOUCHER 1 -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -163,7 +156,6 @@
 
             </LinearLayout>
 
-            <!-- VOUCHER 2 -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -212,93 +204,74 @@
             </LinearLayout>
 
         </LinearLayout>
-
     </ScrollView>
 
-    <!-- BOTTOM NAVIGATION -->
     <FrameLayout
         android:layout_width="match_parent"
-        android:layout_height="78dp">
+        android:layout_height="85dp">
 
-        <!-- BACKGROUND -->
         <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="58dp"
+            android:layout_height="60dp"
             android:layout_gravity="bottom"
             android:background="#EC6C9E"
             android:gravity="center"
             android:orientation="horizontal"
-            android:paddingStart="18dp"
-            android:paddingEnd="18dp">
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp">
 
-            <!-- DISKON -->
             <ImageView
-                android:id="@+id/navDiskon"
-                android:layout_width="22dp"
-                android:layout_height="22dp"
+                android:id="@+id/navSale"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
                 android:layout_weight="1"
-                android:src="@android:drawable/star_big_on"
-                app:tint="#FFFFFF"
-                android:visibility="visible"
-                android:contentDescription="Diskon"/>
+                android:contentDescription="Sale"
+                android:src="@drawable/ic_sale" />
 
-            <!-- VOUCHER -->
             <ImageView
-                android:id="@+id/navVoucher"
-                android:layout_width="22dp"
-                android:layout_height="22dp"
+                android:id="@+id/navKerjasama"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
                 android:layout_weight="1"
-                android:src="@android:drawable/ic_menu_share"
-                app:tint="#FFFFFF"
-                android:visibility="visible"
-                android:contentDescription="Voucher"/>
+                android:contentDescription="Kerjasama"
+                android:src="@drawable/ic_kerjasama" />
 
-            <!-- SPACE -->
             <Space
-                android:layout_width="65dp"
+                android:layout_width="70dp"
                 android:layout_height="wrap_content"/>
 
-            <!-- TEAM -->
             <ImageView
-                android:id="@+id/navTeam"
-                android:layout_width="22dp"
-                android:layout_height="22dp"
+                android:id="@+id/navWO"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
                 android:layout_weight="1"
-                android:src="@android:drawable/ic_menu_myplaces"
-                app:tint="#FFFFFF"
-                android:visibility="visible"
-                android:contentDescription="Team"/>
+                android:contentDescription="WO"
+                android:src="@drawable/ic_wo" />
 
-            <!-- PROFILE -->
             <ImageView
                 android:id="@+id/navProfile"
-                android:layout_width="22dp"
-                android:layout_height="22dp"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
                 android:layout_weight="1"
-                android:src="@android:drawable/ic_menu_manage"
-                app:tint="#FFFFFF"
-                android:visibility="visible"
-                android:contentDescription="Profile"/>
+                android:contentDescription="Profile"
+                android:src="@drawable/ic_profile" />
 
         </LinearLayout>
 
-        <!-- HOME -->
         <LinearLayout
-            android:layout_width="56dp"
-            android:layout_height="56dp"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
             android:layout_gravity="top|center_horizontal"
             android:background="@drawable/bg_home_circle"
             android:gravity="center"
-            android:elevation="8dp">
+            android:elevation="10dp">
 
             <ImageView
                 android:id="@+id/navHome"
-                android:layout_width="26dp"
-                android:layout_height="26dp"
-                android:src="@android:drawable/ic_menu_view"
-                app:tint="#EC6C9E"
-                android:visibility="visible"
-                android:contentDescription="Home"/>
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:contentDescription="Home"
+                android:src="@drawable/ic_home" />
 
         </LinearLayout>
     </FrameLayout>
